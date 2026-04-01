@@ -1,0 +1,50 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+    <div class="row">
+     <div class="col-8 offset-2">
+     <h2>Create a new Listing</h2>
+   <form method="post" action="/listings" novalidate class="needs-validation">
+  <div class="mb-3">
+    <label for="title" class="form-label">Title</label> <br>
+     <input name="listing[title]" placeholder="Enter title" type="text" class="form-control" required>
+     <div class="invalid-feedback">Title should be valid</div>
+     <div class="valid-feedback">correct</div>
+  </div>
+  
+   <div class="mb-3">
+    <label for="description" class="form-label">description</label> <br>
+    <textarea name="listing[description]" placeholder="Enter description" type="text" class="form-control" required></textarea>
+     <div class="invalid-feedback">Enter  your description</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+  
+  <div class="row">
+     <div class="mb-3 col-md-4">
+    <label for="price" class="form-label">price</label> <br>
+    <input name="listing[price]" placeholder="1200"  class="form-control" required>
+     <div class="invalid-feedback">price  should be valid number</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+    <div class="mb-3 col-md-8">
+    <label for="country" class="form-label">country</label> <br>
+    <input name="listing[country]" placeholder="india" class="form-control" type="text" required>
+     <div class="invalid-feedback">country should be valid name</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+  </div> 
+
+   <div class="mb-3">
+    <label for="location" class="form-label">location</label> <br>
+     <input name="listing[location]" placeholder="jaipur,odisha" type="text" class="form-control" required>
+      <div class="invalid-feedback">location should be valid</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+  
+   <br>
+    <button class="btn btn-dark add-btn">Add</button>
+    </form>
+    </div>
+     </div>
+
+
+</body>

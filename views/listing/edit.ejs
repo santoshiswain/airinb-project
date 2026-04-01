@@ -1,0 +1,53 @@
+
+<% layout("/layouts/boilerplate") %>
+<body>
+    <div class="row mt-3">
+        <div class="col-8 offset-2">    <h2>Edit your listing</h2>
+   <form method="post" action="/listings/<%=list._id%>?_method=PATCH" class="needs-validation" novalidate>
+    <div class="mb-3">
+      <label for="title" class="form-label">Title</label> <br>
+      <input name="listing[title]" value="<%=list.title%>" class="form-control" required>
+       <div class="invalid-feedback">Title should be valid</div>
+     <div class="valid-feedback">correct</div>
+    </div> 
+   
+   <div class="mb-3">
+     <label for="description" class="form-label">description</label> <br>
+   <textarea name="listing[description]" class="form-control" required><%=list.description%> </textarea>
+    <div class="invalid-feedback">Enter  your description</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+   <div class="mb-3">
+    <label for="image" class="form-label">image link</label> <br>
+    <input name="listing[image.url]" value="<%=list.image.url%>"  class="form-control" required>
+   </div>
+   <div class="row">
+   <div class="mb-3 col-md-4">
+    <label for="price" class="form-label">price</label> <br>
+    <input name="listing[price]" value="<%=list.price%>"  class="form-control" required>
+     <div class="invalid-feedback">price  should be valid number</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+   <div class="mb-3 col-md-8">
+    <label for="country" class="form-label">country</label> <br>
+    <input name="listing[location]" value="<%=list.title%>" class="form-control" required>
+     <div class="invalid-feedback">country should be valid name</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+   </div>
+   <div class="mb-3">
+    <label for="location" class="form-label">location</label> <br>
+    <input name="listing[country]" value="<%=list.title%>" class="form-control" required>
+      <div class="invalid-feedback">location should be valid</div>
+     <div class="valid-feedback">correct</div>
+   </div>
+    
+   <br>
+   <br>
+   <button class="btn btn-dark add-btn mt-3">Edit</button>
+   </form> </div>
+    </div>
+
+</body>
+ 
+  
